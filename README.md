@@ -12,6 +12,7 @@ Mantenido por **EC3AJE Joan** · Más información y artículos en mi blog: [EC3
 | :--- | :--- | :--- |
 | [`py-fusion-adif/fusion_adif.py`](./py-fusion-adif/fusion_adif.py) | Python (Tkinter) | Fusionador gráfico de libros de guardia ADIF (`.adi`, `.adif`, `.ide`) con detección y eliminación de QSOs duplicados. |
 | [`py-CW/morse.py`](./py-CW/morse.py) | Python (Tkinter + sounddevice) | Entrenador de Telegrafía Morse |
+| [`py-puente-UDP/puente_UDP_logger.py`](./py-puente-UDP/puente_UDP_logger.py) | Python | Escucha tramas UDP del protocolo FT8 (WSJT-X / qFT8) reenvía todas las tramas intactas a múltiples destinos, (puertos 2238 y 2239)  muestra un contador de contactos y colores de la trama por consola + guarda un registro en disco y reproduce un aviso sonoro por cada nuevo contacto registrado.|
 
 *(Iré añadiendo nuevas herramientas en sus respectivas carpetas a medida que se publiquen).*
 
