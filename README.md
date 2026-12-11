@@ -2,7 +2,7 @@
 
 Colección de scripts y pequeñas utilidades de código abierto para **radioafición**, desarrolladas en **Python**, **C++** y plataformas como **ESP32**.
 
-Mantenido por **EC3AJE Joan** · Más información y artículos en mi blog: [Nombre de tu blog](https://ec3aje.blogspot.com/)
+Mantenido por **EC3AJE Joan** · Más información y artículos en mi blog: [EC3AJE](https://ec3aje.blogspot.com/)
 
 ---
 
@@ -11,6 +11,7 @@ Mantenido por **EC3AJE Joan** · Más información y artículos en mi blog: [Nom
 | Carpeta / Archivo | Tecnología | Descripción |
 | :--- | :--- | :--- |
 | [`py-fusion-adif/fusion_adif.py`](./py-fusion-adif/fusion_adif.py) | Python (Tkinter) | Fusionador gráfico de libros de guardia ADIF (`.adi`, `.adif`, `.ide`) con detección y eliminación de QSOs duplicados. |
+| [`py-CW/morse.py`](./py-CW/morse.py) | Python (Tkinter + sounddevice) | Entrenador de Telegrafía Morse |
 
 *(Iré añadiendo nuevas herramientas en sus respectivas carpetas a medida que se publiquen).*
 
